@@ -1,4 +1,4 @@
-./°*•GLASSIFY•*°\.
+./°*•GLASSIFY•*°\\.
 
 
 Abra-Kadabra-Alakazam,
