@@ -22,6 +22,7 @@ PICTURES OF SETUP
  The majority of the complexity in the assembly is embedded below the chute, this region enables the motor to turn the chute. This portion is where the majority of 3D printed pieces are embedded and is visualised here. 
 ASSEMBLY VIDEO
 
+
 As can be seen there are 3 discs incorporated into the bottom of the pipe. The central disc extends up and slots around the output chute. The two external discs act to hold the central rotating portion in place, 3D printed bearings are included between each for ease of rotation. The central portion is actuated by a shaft which is controlled by the servo motor. This is held in a casing beneath the lowest disc. 
 The files for each of these parts are included in the folder 3D Models. These files are print ready and a full assembly guide is also included below for anyone looking to recreate this project. 
 ASSEMBLY GUIDE
@@ -40,6 +41,7 @@ Our team consists of Ross Crawford, Reuben Docea and Gergely Pogany, 3 Biomedica
 ### Hardware
 
 The original theoretical design process was carried out collectively. 
+
 Ross – 
 * Modelling:
   * Top disk
@@ -54,6 +56,7 @@ Reuben –
   * Servo Casing
   * Bearings 
   * Pi Casing
+
 Gergerly –
 * PCB design
 * PCB soldering
@@ -64,7 +67,7 @@ Ross – Switch Polling, Creating final script
 Reuben – Classification
 Gergerly – Motor and LCD
 
-##Gantt Chart
+## Gantt Chart
 Below is a Gantt chart detailing the intended schedule for this project. This chart begins on February 15th as prior to this an alternative project was being pursued which had to be abandoned due to hardware limitations.  
  
 ## Plan Implementation
@@ -92,6 +95,15 @@ Due to the nature of the task we are undertaking the majority of issues are unpr
 ## Building guide
 
 # Social Media Links
+Our social media presence focussed primarily on facebook and instagram as they allowed us to easily share our material with those it might interest through the use of hashtags and posting to groups. 
+
+[Facebook](https://www.facebook.com/weGlassify/ "Facebook")
+
+[Instagram](https://www.instagram.com/weglassify/ "Instagram")
+
+[youtube](https://www.youtube.com/channel/UCidNEyW01QIn9IH4PmXxryQ/about?disable_polymer=1 "Youtube")
+
+
 # Acknowledgements to Libraries Used
 In order to create the code to run Glassify the following libraries were used.
 
