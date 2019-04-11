@@ -1,6 +1,8 @@
 # Glassify
 Glassify is a low cost, easily integrated real time colour sorting system. Its primary purpose is to sort glass bottles of different colours to aid in the recycling process. Despite this it could be easily optimised for other colour sorting applications.
 
+[![A video summary of Glassify](https://img.youtube.com/vi/iapjhaJnOS8/3.jpg)](https://www.youtube.com/watch?v=iapjhaJnOS8)
+
 # Motivation
 The UK alone recycles 752,000 tonnes of glass each year. This saves around 237 million kilograms of CO<sub>2</sub> from being released into the atmosphere. 
 
