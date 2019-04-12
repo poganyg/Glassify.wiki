@@ -1,7 +1,7 @@
 # Glassify
 Glassify is a low cost, easily integrated real time colour sorting system. Its primary purpose is to sort glass bottles of different colours to aid in the recycling process. Despite this it could be easily optimised for other colour sorting applications.
 
-[![A video summary of Glassify](https://img.youtube.com/vi/iapjhaJnOS8/3.jpg)](https://www.youtube.com/watch?v=iapjhaJnOS8)
+[![A video summary of Glassify](https://img.youtube.com/vi/iapjhaJnOS8/0.jpg)](https://www.youtube.com/watch?v=iapjhaJnOS8)
 
 # Motivation
 The UK alone recycles 752,000 tonnes of glass each year. This saves around 237 million kilograms of CO<sub>2</sub> from being released into the atmosphere. 
@@ -23,7 +23,7 @@ PICTURES OF SETUP
 
  The majority of the complexity in the assembly is embedded below the chute, this region enables the motor to turn the chute. This portion is where the majority of 3D printed pieces are embedded and is visualised here. 
 
-[![A visualisation of Glassify's internal mechanism](https://img.youtube.com/vi/UAzmWVJm4zI/2.jpg)](https://www.youtube.com/watch?v=UAzmWVJm4zI)
+[![A visualisation of Glassify's internal mechanism](https://img.youtube.com/vi/UAzmWVJm4zI/0.jpg)](https://www.youtube.com/watch?v=UAzmWVJm4zI)
 
 As can be seen there are 3 discs incorporated into the bottom of the pipe. The central disc extends up and slots around the output chute. The two external discs act to hold the central rotating portion in place, 3D printed bearings are included between each for ease of rotation. The central portion is actuated by a shaft which is controlled by the servo motor. This is held in a casing beneath the lowest disc. 
 The files for each of these parts are included in the folder 3D Models. These files are print ready and a full assembly guide is also included below for anyone looking to recreate this project. 
