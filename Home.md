@@ -35,7 +35,13 @@ ASSEMBLY GUIDE
 This project makes use of twp printed circuit boards manufactured at Glasgow University. If attempting to recreate this project it is strongly advised to make use of such a board in order to ...
 The main PCB brings everything together and inserts directly on to the raspberry Pi's inbuilt pins. The design for this board is shown below.
 
+![main PCB circuit board](https://github.com/poganyg/Glassify/blob/master/Images/main_circuit-brd.svg)
+![schematic of main pcb](https://github.com/poganyg/Glassify/blob/master/Images/main_board_schematic.png)
+
 The second PCB is far simpler and used to power the surface mounted LEDs, it is designed around the camera in order to obtain an even light distribution and not negatively impact classification. Again the schematic is shown below. 
+
+![Circuit of LED PCB](https://github.com/poganyg/Glassify/blob/master/Images/LED_circuit-brd.svg)
+![LED PCB schematic](https://github.com/poganyg/Glassify/blob/master/Images/LED_board_schematic.png)
 
 All the files required to have either of these PCBs produced can be found in the [hardware/PCB folder](https://github.com/poganyg/Glassify/tree/master/hardware/PCB) of this repository.
 
@@ -87,7 +93,7 @@ Gergerly – Motor, LCD and Menu
 ## Gantt Chart
 Below is a Gantt chart detailing the intended schedule for this project. This chart begins on February 15th as prior to this an alternative project was being pursued which had to be abandoned due to hardware limitations.  
  
-
+[Gantt Chart](https://github.com/poganyg/Glassify/blob/master/Images/Gantt%20chart4.pdf)
 
 ## Plan Implementation
 Due to the nature of the task we are undertaking the majority of issues are unpredictable. As a result aside from the pre-set plan and task distribution further aims and work was designated on a day by day basis during brief agile meetings each morning.  
