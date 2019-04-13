@@ -16,8 +16,7 @@ Glass can be 100% recycled with no loss in quality. Glasses ability to be recycl
 
 We propose a simple solution that could be integrated at any level in the recycling chain. Glassify is an incredibly low cost system which rapidly sorts glass by colour.
 
-# How it works
-## Hardware
+# Hardware
 The hardware consists primarily of PVC pipes with incorporated 3D printed parts. 3 pipes are used in the final set up, three 120mm diameter and one 100mm tube. The 120mm first acts as an input tube and houses a small switch to detect the entry of glass bottles. The next houses the pi, camera, PCB and LCD screen and is where the classification takes place. The third acts as a housing for the 3D printed setup required to allow the motor to actuate the chute. The chute is created from the 100mm pipe and is actuated by the motor in order to direct glass to its appropriate location. Photos of the full setup are shown below.
 PICTURES OF SETUP
 
@@ -32,7 +31,7 @@ The files for each of these parts are included in the folder 3D Models. These fi
 
 ASSEMBLY GUIDE
 
-##PCB and Circuit Design
+## PCB and Circuit Design
 This project makes use of twp printed circuit boards manufactured at Glasgow University. If attempting to recreate this project it is strongly advised to make use of such a board in order to ...
 The main PCB brings everything together and inserts directly on to the raspberry Pi's inbuilt pins. The design for this board is shown below.
 
@@ -41,7 +40,7 @@ The second PCB is far simpler and used to power the surface mounted LEDs, it is 
 All the files required to have either of these PCBs produced can be found in the [hardware/PCB folder](https://github.com/poganyg/Glassify/tree/master/hardware/PCB) of this repository.
 
 
-## Software
+# Software
 Our classification system utilises OpenCV to separate colours.
 Images of masked classified bottles.
 
