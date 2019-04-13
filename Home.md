@@ -134,8 +134,8 @@ Our social media presence focussed primarily on facebook and instagram as they a
 # Acknowledgements to Libraries Used
 In order to create the code to run Glassify the following libraries were used.
 
-[cppThread] (https://github.com/berndporr/cppThread "cppThread") by [Bernd Porr](https://github.com/berndporr/ "Bernd Porr") 
+[cppThread](https://github.com/berndporr/cppThread "cppThread") by [Bernd Porr](https://github.com/berndporr/ "Bernd Porr") 
 
 [gpio-sysfs](https://github.com/berndporr/gpio-sysfs "gpio-sysfs") by [Bernd Porr](https://github.com/berndporr/ "Bernd Porr")
 
-Raspberry-PI-Servo by Omar Aflak         Username: OmarAflak	
+[Raspberry-PI-Servo](https://github.com/OmarAflak/Raspberry-PI-Servo "Raspberry-PI-Servo") by [Omar Aflak](https://github.com/OmarAflak "Omar Aflak")
