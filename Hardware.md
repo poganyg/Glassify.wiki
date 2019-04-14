@@ -21,6 +21,7 @@ The most critical portions of this setup are enclosed in the case on the middle 
 As can be seen there are 3 discs incorporated into the bottom of the pipe. The central disc extends up and slots around the output chute. The two external discs act to hold the central rotating portion in place, 3D printed bearings are included between each for ease of rotation. The central portion is actuated by a shaft which is controlled by the servo motor. This is held in a casing beneath the lowest disc. 
 The files for each of these parts are included in the folder 3D Models. These files are print ready and a full assembly guide is also included below for anyone looking to recreate this project. 
 
+The STL files of the 3D models can be found [here](https://github.com/poganyg/Glassify/tree/master/hardware/3DModels/STL%20Files).
 
 ## PCB and Circuit Design
 
@@ -35,7 +36,7 @@ The second PCB is far simpler and used to power the surface mounted LEDs, it is 
 ![Circuit of LED PCB](https://github.com/poganyg/Glassify/blob/master/Images/LED_circuit-brd.png)
 ![LED PCB schematic](https://github.com/poganyg/Glassify/blob/master/Images/LED_board_schematic_cropped.png)
 
-All the files required to have either of these PCBs produced can be found in the [hardware/PCB folder](https://github.com/poganyg/Glassify/tree/master/hardware/PCB) of this repository.
+All the files required to have either of these PCBs produced can be found in the [here](https://github.com/poganyg/Glassify/tree/master/hardware/PCB).
 
 
 [Assembly Guide](https://github.com/poganyg/Glassify/wiki/Assembly-Guide)
