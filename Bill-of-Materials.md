@@ -1,0 +1,1 @@
+Should split BoM up to main structure and PCB
