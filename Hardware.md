@@ -1,4 +1,3 @@
-
 [Assembly Guide](https://github.com/poganyg/Glassify/wiki/Assembly-Guide)
 
 [Bill of Materials](https://github.com/poganyg/Glassify/wiki/Bill-of-Materials)
@@ -10,7 +9,7 @@ PICTURES OF SETUP
 
 The most critical portions of this setup are enclosed in the case on the middle pipe. Here the Pi, PCB and LCD are held in the back portion and the camera and LEDs with associated PCB are held in the inner portion. The LEDs cast white light into the white interior of the tube and function to bring the standard colour values too zero to aid in colour classification. This portion of the set up is shown in more detail below. 
 
- The majority of the complexity in the assembly is embedded below the chute, this region enables the motor to turn the chute. This portion is where the majority of 3D printed pieces are embedded and is visualised here. 
+The majority of the complexity in the assembly is embedded below the chute, this region enables the motor to turn the chute. This portion is where the majority of 3D printed pieces are embedded and is visualised here. 
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=UAzmWVJm4zI" target="_blank">
@@ -28,13 +27,23 @@ The STL files of the 3D models can be found [here](https://github.com/poganyg/Gl
 This project makes use of twp printed circuit boards manufactured at Glasgow University. If attempting to recreate this project it is strongly advised to make use of such a board in order to ...
 The main PCB brings everything together and inserts directly on to the raspberry Pi's inbuilt pins. The design for this board is shown below.
 
-![main PCB circuit board](https://github.com/poganyg/Glassify/blob/master/Images/glassify-brd.png)
-![schematic of main pcb](https://github.com/poganyg/Glassify/blob/master/Images/main_board_schematic_cropped.png)
+<p align="center">
+<img src="https://github.com/poganyg/Glassify/blob/master/Images/glassify-brd.png" alt="main PCB circuit board" height=600 > 
+</p>
+
+<p align="center">
+<img src="https://github.com/poganyg/Glassify/blob/master/Images/main_board_schematic_cropped.png" alt="schematic of main pcb" height=600 > 
+</p>
 
 The second PCB is far simpler and used to power the surface mounted LEDs, it is designed around the camera in order to obtain an even light distribution and not negatively impact classification. Again the schematic is shown below. 
 
-![Circuit of LED PCB](https://github.com/poganyg/Glassify/blob/master/Images/LED_circuit-brd.png)
-![LED PCB schematic](https://github.com/poganyg/Glassify/blob/master/Images/LED_board_schematic_cropped.png)
+<p align="center">
+<img src="https://github.com/poganyg/Glassify/blob/master/Images/LED_circuit-brd.png" alt="Circuit of LED PCB" height=400 > 
+</p>
+
+<p align="center">
+<img src="https://github.com/poganyg/Glassify/blob/master/Images/LED_board_schematic_cropped.png" alt="LED PCB schematic" height=600 > 
+</p>
 
 All the files required to have either of these PCBs produced can be found in the [here](https://github.com/poganyg/Glassify/tree/master/hardware/PCB).
 
