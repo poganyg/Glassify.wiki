@@ -1,4 +1,4 @@
-# Glassify 
+# Glassify :trollface:
 Glassify is a low cost, easily integrated real time colour sorting system. Its primary purpose is to sort glass bottles of different colours to aid in the recycling process. Despite this it could be easily optimised for other colour sorting applications.
 
 <p align="center">
