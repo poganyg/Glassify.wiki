@@ -27,12 +27,12 @@ The files for each of these parts are included in the folder 3D Models. These fi
 This project makes use of twp printed circuit boards manufactured at Glasgow University. If attempting to recreate this project it is strongly advised to make use of such a board in order to ...
 The main PCB brings everything together and inserts directly on to the raspberry Pi's inbuilt pins. The design for this board is shown below.
 
-![main PCB circuit board](https://github.com/poganyg/Glassify/blob/master/Images/glassify-brd.eps)
+![main PCB circuit board](https://github.com/poganyg/Glassify/blob/master/Images/glassify-brd.png)
 ![schematic of main pcb](https://github.com/poganyg/Glassify/blob/master/Images/main_board_schematic_cropped.png)
 
 The second PCB is far simpler and used to power the surface mounted LEDs, it is designed around the camera in order to obtain an even light distribution and not negatively impact classification. Again the schematic is shown below. 
 
-![Circuit of LED PCB](https://github.com/poganyg/Glassify/blob/master/Images/LED_circuit-brd.eps)
+![Circuit of LED PCB](https://github.com/poganyg/Glassify/blob/master/Images/LED_circuit-brd.png)
 ![LED PCB schematic](https://github.com/poganyg/Glassify/blob/master/Images/LED_board_schematic_cropped.png)
 
 All the files required to have either of these PCBs produced can be found in the [hardware/PCB folder](https://github.com/poganyg/Glassify/tree/master/hardware/PCB) of this repository.
