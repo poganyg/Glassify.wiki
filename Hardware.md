@@ -2,6 +2,8 @@
 
 [Bill of Materials](https://github.com/poganyg/Glassify/wiki/Bill-of-Materials)
 
+___
+
 # Main structure
 
 The hardware consists primarily of PVC pipes with incorporated 3D printed parts. 3 pipes are used in the final set up, three 120mm diameter and one 100mm tube. The 120mm first acts as an input tube and houses a small switch to detect the entry of glass bottles. The next houses the pi, camera, PCB and LCD screen and is where the classification takes place. The third acts as a housing for the 3D printed setup required to allow the motor to actuate the chute. The chute is created from the 100mm pipe and is actuated by the motor in order to direct glass to its appropriate location. Photos of the full setup are shown below.
@@ -47,6 +49,7 @@ The second PCB is far simpler and used to power the surface mounted LEDs, it is 
 
 All the files required to have these PCBs produced can be found in the [hardware/PCB](https://github.com/poganyg/Glassify/tree/master/hardware/PCB) folder.
 
+___
 
 [Assembly Guide](https://github.com/poganyg/Glassify/wiki/Assembly-Guide)
 
