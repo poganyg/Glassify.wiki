@@ -7,7 +7,7 @@ Upon boot-up, it automatically enters into the menu state, which means that the 
 
 #### Rest Position
 
-Sets the resting angle of the output chute, which angle also coincides with the position at which the clear bottles are outputted at. This angle should always be kept in the centre and this parameter should only be adjusted in the unlikely case the servo has been knocked out of its place. The maximum and minimum angles the rest position can be set to depend on the value of the _separation angle_ parameter.
+Sets the resting angle of the output chute, which angle also coincides with the position at which the clear bottles are outputted at. This angle should always be kept in the centre and this parameter should only be adjusted in the unlikely case the servo has been knocked out of its place. The maximum and minimum angles the rest position can be set depending on the value of the _separation angle_ parameter.
 
 #### Separation Angle
 
