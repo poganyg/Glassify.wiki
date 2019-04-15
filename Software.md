@@ -2,6 +2,7 @@
 
 [Documentation](https://poganyg.github.io/Glassify)
 
+[Testing](https://poganyg.github.io/Testing)
 ___
 
 # Software
@@ -28,9 +29,13 @@ The menu has three options:
 
 These calibration values are then saved and loaded upon the boot-up of the system.
 When a bottle is detected at the input the Menu is immediately terminated and the classification starts.
-___
 
+## The Real-Time Aspect
+The real-time aspect of this project is ensured by the unimpeded fall of the bottles to be sorted. The software must be able to classify the images taken by the camera quickly enough to be able to signal the servo to move to the right angle *before* the bottle hits the bottom of the tube. The quick processing required for this is achieved by utilising threads to delegate tasks to in order to be able to run these simultaneously. The resolution of the images to be classified were also reduced in order to save processing time. The switch activating the classification upon the inputting of a bottle is polled continuously in order to be able to start sampling immediately after the bottle has entered the device.
+___
 
 [Installation](https://github.com/poganyg/Glassify/wiki/Installation)
 
 [Documentation](https://poganyg.github.io/Glassify)
+
+[Testing](https://poganyg.github.io/Testing)
