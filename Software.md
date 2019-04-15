@@ -14,9 +14,9 @@ OpenCV is used to process the captured images. A thresholding was impleneted bas
 Add a bit more to it, e.g. building up of a baseline, waiting for a few classification until the motor is turned
 
 <p align="center">
-  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle03.jpg" alt="Bottle 3" height = 250> 
-  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle04.jpg" alt="Bottle 4" height = 250> 
-  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle05.jpg" alt="Bottle 5" height = 250> 
+  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle03.jpg" alt="Bottle 3" height = 200> 
+  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle04.jpg" alt="Bottle 4" height = 200> 
+  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle05.jpg" alt="Bottle 5" height = 200> 
   </a>
 </p>
 
