@@ -6,8 +6,7 @@ ___
 
 # Main structure
 
-The hardware consists primarily of PVC pipes with incorporated 3D printed parts. 3 pipes are used in the final set up, three 120mm diameter and one 100mm tube. The 120mm first acts as an input tube and houses a small switch to detect the entry of glass bottles. The next houses the pi, camera, PCB and LCD screen and is where the classification takes place. The third acts as a housing for the 3D printed setup required to allow the motor to actuate the chute. The chute is created from the 100mm pipe and is actuated by the motor in order to direct glass to its appropriate location. Photos of the full setup are shown below.
-PICTURES OF SETUP
+The hardware consists primarily of PVC pipes with incorporated 3D printed parts. 3 pipes are used in the final set up, three 120mm diameter and one 100mm tube. The 120mm first acts as an input tube and houses a small switch to detect the entry of glass bottles. The next houses the pi, camera, PCB and LCD screen and is where the classification takes place. The third acts as a housing for the 3D printed setup required to allow the motor to actuate the chute. The chute is created from the 100mm pipe and is actuated by the motor in order to direct glass to its appropriate location.
 
 The most critical portions of this setup are enclosed in the case on the middle pipe. Here the Pi, PCB and LCD are held in the back portion and the camera and LEDs with associated PCB are held in the inner portion. The LEDs cast white light into the white interior of the tube and function to bring the standard colour values too zero to aid in colour classification. This portion of the set up is shown in more detail below. 
 
@@ -26,7 +25,7 @@ The STL files of the 3D models can be found in the [hardware/3DModels/STL Files]
 
 ## PCB and Circuit Design
 
-This project makes use of twp printed circuit boards manufactured at Glasgow University. If attempting to recreate this project it is strongly advised to make use of such a board in order to ...
+This project makes use of two printed circuit boards manufactured at Glasgow University. If attempting to recreate this project it is strongly advised to make use of such a board in order to simplify cabling, however the project can be built without one too.
 The main PCB brings everything together and inserts directly on to the raspberry Pi's inbuilt pins. The design for this board is shown below.
 
 <p align="center">
