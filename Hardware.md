@@ -1,4 +1,4 @@
-[Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly%20guid.pdfe)
+[Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly_guide.pdf)
 
 [Bill of Materials](https://github.com/poganyg/Glassify/wiki/Bill-of-Materials)
 
@@ -50,7 +50,7 @@ All the files required to have these PCBs produced can be found in the [hardware
 
 ___
 
-[Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly%20guid.pdf)
+[Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly_guide.pdf)
 
 [Bill of Materials](https://github.com/poganyg/Glassify/wiki/Bill-of-Materials)
 
