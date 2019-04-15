@@ -17,11 +17,12 @@ The rest of the code required to run the system is on this GitHub. This can be c
 
 ```
 git clone https://github.com/poganyg/Glassify.git
-cd ./src/build
+cd Glassify
+mkdir build
+cd build
 cmake ..
 make
 ```
-
 After rebooting the system (```sudo shutdown -r now```) the program will start automatically.
 
 ___
