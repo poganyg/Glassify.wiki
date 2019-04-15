@@ -1,6 +1,6 @@
 [Installation](https://github.com/poganyg/Glassify/wiki/Installation)
 
-[Documentation](https://github.com/poganyg/Glassify/wiki/Documentation)
+[Documentation](https://poganyg.github.io/Glassify)
 
 ___
 
@@ -28,4 +28,4 @@ ___
 
 [Installation](https://github.com/poganyg/Glassify/wiki/Installation)
 
-[Documentation](https://github.com/poganyg/Glassify/wiki/Documentation)
+[Documentation](https://poganyg.github.io/Glassify)
