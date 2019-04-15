@@ -7,6 +7,6 @@
 + [Software](https://github.com/poganyg/Glassify/wiki/Software)
   + [Installation](https://github.com/poganyg/Glassify/wiki/Installation)
   + [Documentation](https://poganyg.github.io/Glassify)
-+ [Testing](https://github.com/poganyg/Glassify/wiki/Testing)
+  + [Testing](https://github.com/poganyg/Glassify/wiki/Testing)
 + [Project Management](https://github.com/poganyg/Glassify/wiki/Project-Management)
 + [Acknowledgements](https://github.com/poganyg/Glassify/wiki/Acknowledgements)
