@@ -10,9 +10,7 @@ ___
 The two main components of the software are a classification algorithm to detect the colour of the falling glass and a menu system which allows for the calibration of certain parameters. The system is always in either of these states, depending if a bottle has been detected at the input or not.
 
 ## Classification
-OpenCV is used to process the captured images. A thresholding was impleneted based on the HSV values extracted from these images. 
-
-Add a bit more to it, e.g. building up of a baseline, waiting for a few classification until the motor is turned
+OpenCV is used to process the captured images. Thresholding is carried out on HSV converted images to extract the levels of green and brown present. The number of pixels present of these colours is then found giving a value for the presence of that colour in the image. A second classification system is used to identify clear glass. The change between the most recently captured image and a base image is how this is quantified.
 
 <p align="center">
   <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle03.jpg" alt="Bottle 3" height = 200> 
