@@ -3,7 +3,7 @@
 + [User Guide](https://github.com/poganyg/Glassify/wiki/User-Guide)
 + [Hardware](https://github.com/poganyg/Glassify/wiki/Hardware)
   + [Bill of Materials](https://github.com/poganyg/Glassify/wiki/Bill-of-Materials)
-  + [Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly%20guid.pdf)
+  + [Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly_guide.pdf)
 + [Software](https://github.com/poganyg/Glassify/wiki/Software)
   + [Installation](https://github.com/poganyg/Glassify/wiki/Installation)
   + [Documentation](https://poganyg.github.io/Glassify)
