@@ -1,4 +1,4 @@
-[Assembly Guide](https://github.com/poganyg/Glassify/wiki/Assembly-Guide)
+[Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly%20guid.pdf)
 
 [Hardware](https://github.com/poganyg/Glassify/wiki/Hardware)
 ___
@@ -44,6 +44,6 @@ Tools
 + Crimping tool
 + Pliers
 ___
-[Assembly Guide](https://github.com/poganyg/Glassify/wiki/Assembly-Guide)
+[Assembly Guide](https://github.com/poganyg/Glassify/blob/gh-pages/Assembly%20guid.pdf)
 
 [Hardware](https://github.com/poganyg/Glassify/wiki/Hardware)
