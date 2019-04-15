@@ -2,6 +2,8 @@
 
 [Documentation](https://poganyg.github.io/Glassify)
 
+[Testing](https://github.com/poganyg/Glassify/wiki/Testing)
+
 ___
 
 The Glassify system is making use of a few 3rd party softwares which you will need to install on your Pi in order to be able to compile and run our code. These are: 
@@ -30,3 +32,5 @@ ___
 [Software](https://github.com/poganyg/Glassify/wiki/Software)
 
 [Documentation](https://poganyg.github.io/Glassify)
+
+[Testing](https://github.com/poganyg/Glassify/wiki/Testing)
