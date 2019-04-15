@@ -13,7 +13,12 @@ OpenCV is used to process the captured images. A thresholding was impleneted bas
 
 Add a bit more to it, e.g. building up of a baseline, waiting for a few classification until the motor is turned
 
-Images of masked classified bottles.
+<p align="center">
+  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle03.jpg" alt="Bottle 3"> 
+  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle04.jpg" alt="Bottle 4"> 
+  <img src="https://github.com/poganyg/Glassify/blob/master/Images/bottle05.jpg" alt="Bottle 5"> 
+  </a>
+</p>
 
 ## Menu
 The menu has three options: 
