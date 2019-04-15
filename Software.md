@@ -2,7 +2,7 @@
 
 [Documentation](https://poganyg.github.io/Glassify)
 
-[Testing](https://poganyg.github.io/Testing)
+[Testing](https://github.com/poganyg/Glassify/wiki/Testing)
 ___
 
 # Software
@@ -38,4 +38,4 @@ ___
 
 [Documentation](https://poganyg.github.io/Glassify)
 
-[Testing](https://poganyg.github.io/Testing)
+[Testing](https://github.com/poganyg/Glassify/wiki/Testing)
